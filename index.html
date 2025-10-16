@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>DOOGOODER - Retro Platformer</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div id="game-container">
+      <canvas id="gameCanvas" width="800" height="600"></canvas>
+      <div id="ui-overlay">
+        <div id="score-display">SCORE: <span id="score">0</span></div>
+        <div id="lives-display">LIVES: <span id="lives">3</span></div>
+        <div id="high-score-display">HIGH: <span id="highscore">0</span></div>
+        <div id="jetpack-bar" style="display: none">
+          <div id="jetpack-bar-label">JETPACK</div>
+          <div id="jetpack-bar-container">
+            <div id="jetpack-bar-fill"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Load scripts in order -->
+    <script src="sound.js"></script>
+    <script src="projectile.js"></script>
+    <script src="coin.js"></script>
+    <script src="goldCoin.js"></script>
+    <script src="jetpack.js"></script>
+    <script src="enemy.js"></script>
+    <script src="stealthMonster.js"></script>
+    <script src="player.js"></script>
+    <script src="ui.js"></script>
+    <script src="main.js"></script>
+  </body>
+</html>
